@@ -15,18 +15,17 @@ Search is its own persistent collection. Leaving Search does not erase the query
 
 Supported helpers include:
 
-- `app:` — source application;
+- `source:` — capture source;
 - `type:` — clip type;
 - `has:note` — clips with notes;
 - `is:pinned` — pinned clips;
 - `is:protected` — protected clips;
 - `regex:` — regular expression search.
 
-An incomplete helper such as `app:` is treated as incomplete rather than “match everything.” Arrow keys navigate results. `Esc` closes the helper menu; on an empty search it returns to the previous collection.
+An incomplete helper such as `source:` is treated as incomplete rather than “match everything.” Arrow keys navigate results. `Esc` closes the helper menu; on an empty search it returns to the previous collection.
 
 Trashed search results are marked and remain chronologically commingled with active results so a Trash action does not reorder the whole result set.
 
 ## Retention
 
-History and Trash have configurable retention. Protected clips are excluded from destructive retention. Hard resource ceilings remain in force even when a user-facing limit is permissive.
-
+Active history, Trash, and Activity History each have independent count and age limits. An active clip that exceeds either enabled history limit moves to Trash (or is purged when Trash is disabled). Trash purges its oldest eligible items when either Trash limit is exceeded, and Activity History removes its oldest entries by the same rule. A zero count means **Unlimited**, and a zero age means **Forever**. Pinned and protected clips are excluded from active-history retention, and protected clips are never auto-purged from Trash. Hard resource ceilings remain in force even when a user-facing limit is permissive.

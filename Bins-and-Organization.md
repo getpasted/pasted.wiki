@@ -16,7 +16,7 @@ If the operation cannot finish, the Bin and clip relationships remain unchanged.
 
 ## Smart Bins
 
-Smart Bins match conditions such as content, source application, type, or origin. They are computed views, so clips are not manually dropped into them.
+Smart Bins match conditions such as content, source, type, or origin. They are computed views, so clips are not manually dropped into them.
 
 Default first-launch Smart Bins are:
 
@@ -31,4 +31,3 @@ Manual Bin order and per-Bin clip order persist across reloads, backups, and CLI
 ## Bin Transforms
 
 A Bin may run one saved Transform when a clip enters it. The original content and previous Bin can be recovered from Revision History when revisions are enabled.
-
